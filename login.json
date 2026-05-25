@@ -1,6 +1,7 @@
 {
     "BOMinator": "BOMinator1",
     "FP_AGENT": "FP_AGENT1",
+    "LOGIN_URL": "https://raw.githubusercontent.com/jiajunlee19/login/refs/heads/master/login.json",
     "MAM_BOM": "MAM_BOM1",
     "MAM_HOLD": "MAM_HOLD1",
     "PCB_COMPLEXITY": "PCB_COMPLEXITY1",
@@ -14,5 +15,6 @@
     "SMT_AOI": "SMT_AOI1",
     "SMT_AOI_REVIEW": "SMT_AOI_REVIEW1",
     "SMT_SPI": "SMT_SPI1",
-    "SMT_SPI_REVIEW": "SMT_SPI_REVIEW1"
+    "SMT_SPI_REVIEW": "SMT_SPI_REVIEW1",
+    "TEST": "TEST1"
 }
